@@ -18,7 +18,7 @@ function mostrarTareas(lista) {
     if (t.completada === true) {
       estado = "[✓]";
     } else {
-      estado = "[ ]";
+      estado = "[X]";
     }
     console.log((i + 1) + ". " + estado + " " + t.titulo + " (" + t.prioridad + ")");
   }

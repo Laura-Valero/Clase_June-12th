@@ -1,8 +1,8 @@
 {
-  "name": "jul_04th",
+  "name": "proyectofinal",
   "version": "1.0.0",
   "description": "",
-  "main": "Clase_Jul04th.js",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "colors": "^1.4.0",
     "prompt-sync": "^4.2.0"
   }
 }

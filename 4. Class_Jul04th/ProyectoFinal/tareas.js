@@ -15,3 +15,6 @@ function eliminarTarea(lista, indice) {
 }
 
 module.exports = { agregarTarea, completarTarea, eliminarTarea };
+//module.exports = {}: El archivo que entrega funciones
+  //Dentro de las {} se ponen las funciones que se quieren compartir
+  //Cualquier cosa que no se anexe se queda privada dentro del archivo
